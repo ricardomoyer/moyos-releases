@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-21T01:56:21Z",
+          "localizedDescription": "Security hardening: no built-in server address, HTTPS required for remote servers, test-only sign-in removed. Enter your server once in the Server section.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b4.ipa",
+          "size": 6117840,
+          "sha256": "fa2d5cc3b21b6dbcaefac190c997de547d58f42bc2e67f1d3beef574514e8461",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "3",
           "date": "2026-12-21T01:06:09Z",
           "localizedDescription": "Initial public AltStore release with hardened build",
