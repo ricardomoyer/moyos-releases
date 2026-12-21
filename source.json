@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "8",
+          "date": "2026-12-21T22:15:12Z",
+          "localizedDescription": "Refined Apple HIG / Liquid Glass theme: monochrome context menus and toolbars, red destructive icons, calm soft-tinted filter chips, neutral badges and avatars, and strict single-CTA prominence.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b8.ipa",
+          "size": 4282544,
+          "sha256": "e50dcf2c077808cef62d2c76630546b16af48c41aeed23b3c95e7375bf5558c0",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "7",
           "date": "2026-12-21T21:03:09Z",
           "localizedDescription": "Added Apple HIG / Landmarks vs. Monochrome theme switcher (with Apple Maps–style category pins) and resolved roadmap hygiene bugs.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b6.ipa",
           "size": 4384419,
           "sha256": "27bd19f558d7250a152fd27b24a6595c6b724c4d981ce98ceeda48fa1c0fcb82",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "5",
-          "date": "2026-12-21T04:21:13Z",
-          "localizedDescription": "Landmarks-only polish, per-user AI budgets, in-app invite signup & password reset, and multi-user security hardening.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b5.ipa",
-          "size": 4289960,
-          "sha256": "b90774e5f4bfb0d8d19af6f29c6fe9ba35ad03c63f5371006a8705805205e1f3",
           "minOSVersion": "27.0"
         }
       ],
