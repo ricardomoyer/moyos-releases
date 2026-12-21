@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "5",
+          "date": "2026-12-21T04:21:13Z",
+          "localizedDescription": "Landmarks-only polish, per-user AI budgets, in-app invite signup & password reset, and multi-user security hardening.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b5.ipa",
+          "size": 4289960,
+          "sha256": "b90774e5f4bfb0d8d19af6f29c6fe9ba35ad03c63f5371006a8705805205e1f3",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "4",
           "date": "2026-12-21T01:56:21Z",
           "localizedDescription": "Security hardening: no built-in server address, HTTPS required for remote servers, test-only sign-in removed. Enter your server once in the Server section.",
