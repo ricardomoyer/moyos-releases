@@ -1,0 +1,42 @@
+{
+  "name": "moyOS Releases",
+  "identifier": "com.moyos.ios.releases",
+  "subtitle": "Personal visual library & taste engine for iOS",
+  "description": "Unsigned iOS releases for sideloading moyOS via AltStore Classic or SideStore.",
+  "iconURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/icon.png",
+  "tintColor": "#000000",
+  "nsfw": false,
+  "apps": [
+    {
+      "name": "moyOS",
+      "bundleIdentifier": "com.moyos.ios",
+      "developerName": "moyOS",
+      "subtitle": "Personal visual library & taste engine",
+      "localizedDescription": "Native iOS client for your self-hosted moyOS visual library, maps, and taste engine. Enter your moyOS server URL on first launch.",
+      "iconURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/icon.png",
+      "tintColor": "#000000",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-21T01:06:09Z",
+          "localizedDescription": "Initial public AltStore release with hardened build",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b3.ipa",
+          "size": 6107821,
+          "sha256": "88a5f7f8d1b7489202b46e0ad9b5352109279381ad338efed3a0bb2647c30c48",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Take photos or short clips to save directly into your moyOS library.",
+          "NSLocationWhenInUseUsageDescription": "Show your current location alongside your saved places on the map.",
+          "NSPhotoLibraryUsageDescription": "Show your recent photos and videos right in Capture for one-tap saving."
+        }
+      }
+    }
+  ],
+  "news": []
+}
