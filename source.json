@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "9",
+          "date": "2026-12-21T23:22:17Z",
+          "localizedDescription": "Native iOS polish & strict Apple HIG cleanup: VisionKit Live Text & Subject Lift with Identify, Save, Search & Note actions in Lightbox; Apple Photos-style drag-to-select across Library, Boards & Picker; Taptic Engine haptics with Account toggle; Reduce-Motion-gated animated SF Symbols; and strict system Dark Mode.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b9.ipa",
+          "size": 4411993,
+          "sha256": "12e25f3a9fad747a13b6a685cfe5da2ad2c507479e99953a6bc18ca6e5ff15a4",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "8",
           "date": "2026-12-21T22:15:12Z",
           "localizedDescription": "Refined Apple HIG / Liquid Glass theme: monochrome context menus and toolbars, red destructive icons, calm soft-tinted filter chips, neutral badges and avatars, and strict single-CTA prominence.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b7.ipa",
           "size": 4285204,
           "sha256": "5b009baf0a460974b9c347f1c182abcf55369fd3c6a9a9c9d5e1517b68e65d29",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "6",
-          "date": "2026-12-21T07:09:41Z",
-          "localizedDescription": "Calibrated grid pinch-to-zoom, smoother screen & tab transitions, single-row Library filters with multi-select Types menu, and a floating Liquid Glass density slider.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b6.ipa",
-          "size": 4384419,
-          "sha256": "27bd19f558d7250a152fd27b24a6595c6b724c4d981ce98ceeda48fa1c0fcb82",
           "minOSVersion": "27.0"
         }
       ],
