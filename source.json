@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "6",
+          "date": "2026-12-21T07:09:41Z",
+          "localizedDescription": "Calibrated grid pinch-to-zoom, smoother screen & tab transitions, single-row Library filters with multi-select Types menu, and a floating Liquid Glass density slider.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b6.ipa",
+          "size": 4384419,
+          "sha256": "27bd19f558d7250a152fd27b24a6595c6b724c4d981ce98ceeda48fa1c0fcb82",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "5",
           "date": "2026-12-21T04:21:13Z",
           "localizedDescription": "Landmarks-only polish, per-user AI budgets, in-app invite signup & password reset, and multi-user security hardening.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b4.ipa",
           "size": 6117840,
           "sha256": "fa2d5cc3b21b6dbcaefac190c997de547d58f42bc2e67f1d3beef574514e8461",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "3",
-          "date": "2026-12-21T01:06:09Z",
-          "localizedDescription": "Initial public AltStore release with hardened build",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b3.ipa",
-          "size": 6107821,
-          "sha256": "88a5f7f8d1b7489202b46e0ad9b5352109279381ad338efed3a0bb2647c30c48",
           "minOSVersion": "27.0"
         }
       ],
