@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "11",
+          "date": "2026-12-22T06:55:00Z",
+          "localizedDescription": "Full-bleed Map canvas (no top frosted bar or Google badge), Search This Area only when needed, native grouped Filters form, and honest In This Area / All Saved Places list.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b11.ipa",
+          "size": 4540877,
+          "sha256": "ca280ec56417985b8d46265a5461f56e506454258951989e243f9e83e870bab0",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "10",
           "date": "2026-12-22T05:25:04Z",
           "localizedDescription": "Maps refinement & Capture fixes: zoomed-out pin clustering, tappable linked photo spots, viewport-scoped Open Now, Search This Area, swipeable place cards with note previews and inline Confirm/Dismiss for suggested pins, multi-select Category filters, Save as Smart Board, Apple & Google Maps handoff, plus pinned Focus More menu on multi-select and Capture cleanup.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b9.ipa",
           "size": 4411993,
           "sha256": "12e25f3a9fad747a13b6a685cfe5da2ad2c507479e99953a6bc18ca6e5ff15a4",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "8",
-          "date": "2026-12-21T22:15:12Z",
-          "localizedDescription": "Refined Apple HIG / Liquid Glass theme: monochrome context menus and toolbars, red destructive icons, calm soft-tinted filter chips, neutral badges and avatars, and strict single-CTA prominence.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b8.ipa",
-          "size": 4282544,
-          "sha256": "e50dcf2c077808cef62d2c76630546b16af48c41aeed23b3c95e7375bf5558c0",
           "minOSVersion": "27.0"
         }
       ],
