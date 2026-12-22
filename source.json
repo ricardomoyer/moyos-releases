@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "10",
+          "date": "2026-12-22T05:25:04Z",
+          "localizedDescription": "Maps refinement & Capture fixes: zoomed-out pin clustering, tappable linked photo spots, viewport-scoped Open Now, Search This Area, swipeable place cards with note previews and inline Confirm/Dismiss for suggested pins, multi-select Category filters, Save as Smart Board, Apple & Google Maps handoff, plus pinned Focus More menu on multi-select and Capture cleanup.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b10.ipa",
+          "size": 4515673,
+          "sha256": "3e8656f53f33c10e5d208d7f7e9caa370c989f355440f5f838fd919b5368a378",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "9",
           "date": "2026-12-21T23:22:17Z",
           "localizedDescription": "Native iOS polish & strict Apple HIG cleanup: VisionKit Live Text & Subject Lift with Identify, Save, Search & Note actions in Lightbox; Apple Photos-style drag-to-select across Library, Boards & Picker; Taptic Engine haptics with Account toggle; Reduce-Motion-gated animated SF Symbols; and strict system Dark Mode.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b8.ipa",
           "size": 4282544,
           "sha256": "e50dcf2c077808cef62d2c76630546b16af48c41aeed23b3c95e7375bf5558c0",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "7",
-          "date": "2026-12-21T21:03:09Z",
-          "localizedDescription": "Added Apple HIG / Landmarks vs. Monochrome theme switcher (with Apple Maps–style category pins) and resolved roadmap hygiene bugs.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b7.ipa",
-          "size": 4285204,
-          "sha256": "5b009baf0a460974b9c347f1c182abcf55369fd3c6a9a9c9d5e1517b68e65d29",
           "minOSVersion": "27.0"
         }
       ],
