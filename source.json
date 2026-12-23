@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "13",
+          "date": "2026-12-23T20:37:03Z",
+          "localizedDescription": "Phase 5 Backlog Importers: Resumable Instagram & TikTok takeout .zip importer in Bulk Import (with folder/item swipe-to-delete, Board mapping, Focus Guides & 0-AI-cost commit) plus in-browser Apple Photos & local folder uploader on Web.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b13.ipa",
+          "size": 4807733,
+          "sha256": "80f540eefa0bf4bb77fd085cb19c3fe4e09af8f45615bbf2d2d17e382e323b73",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "12",
           "date": "2026-12-23T06:02:48Z",
           "localizedDescription": "Restored pinch-to-zoom without accidental item opens, single-row Library filters with multi-select Types menu, floating Liquid Glass density slider, smoother transitions, and the Apple HIG (default) vs. Monochrome theme switcher alongside all Maps, Live Text, haptics & drag-to-select updates.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b11.ipa",
           "size": 4540877,
           "sha256": "ca280ec56417985b8d46265a5461f56e506454258951989e243f9e83e870bab0",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "10",
-          "date": "2026-12-22T05:25:04Z",
-          "localizedDescription": "Maps refinement & Capture fixes: zoomed-out pin clustering, tappable linked photo spots, viewport-scoped Open Now, Search This Area, swipeable place cards with note previews and inline Confirm/Dismiss for suggested pins, multi-select Category filters, Save as Smart Board, Apple & Google Maps handoff, plus pinned Focus More menu on multi-select and Capture cleanup.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b10.ipa",
-          "size": 4515673,
-          "sha256": "3e8656f53f33c10e5d208d7f7e9caa370c989f355440f5f838fd919b5368a378",
           "minOSVersion": "27.0"
         }
       ],
