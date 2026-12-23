@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "12",
+          "date": "2026-12-23T06:02:48Z",
+          "localizedDescription": "Restored pinch-to-zoom without accidental item opens, single-row Library filters with multi-select Types menu, floating Liquid Glass density slider, smoother transitions, and the Apple HIG (default) vs. Monochrome theme switcher alongside all Maps, Live Text, haptics & drag-to-select updates.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b12.ipa",
+          "size": 4628470,
+          "sha256": "1f0898c1163fee8df830c47e2f628123d8e0c42832bfb2470e8b88eb68a752da",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "11",
           "date": "2026-12-22T06:55:00Z",
           "localizedDescription": "Full-bleed Map canvas (no top frosted bar or Google badge), Search This Area only when needed, native grouped Filters form, and honest In This Area / All Saved Places list.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b10.ipa",
           "size": 4515673,
           "sha256": "3e8656f53f33c10e5d208d7f7e9caa370c989f355440f5f838fd919b5368a378",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "9",
-          "date": "2026-12-21T23:22:17Z",
-          "localizedDescription": "Native iOS polish & strict Apple HIG cleanup: VisionKit Live Text & Subject Lift with Identify, Save, Search & Note actions in Lightbox; Apple Photos-style drag-to-select across Library, Boards & Picker; Taptic Engine haptics with Account toggle; Reduce-Motion-gated animated SF Symbols; and strict system Dark Mode.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b9.ipa",
-          "size": 4411993,
-          "sha256": "12e25f3a9fad747a13b6a685cfe5da2ad2c507479e99953a6bc18ca6e5ff15a4",
           "minOSVersion": "27.0"
         }
       ],
