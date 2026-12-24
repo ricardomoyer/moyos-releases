@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "16",
+          "date": "2026-12-24T19:40:39Z",
+          "localizedDescription": "Paste TikTok and Instagram Reels or Carousels directly into Capture to extract recipes, guides, places, key moments, and clean photo stacks without storing videos, plus friendlier platform-restriction messages.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b16.ipa",
+          "size": 5058236,
+          "sha256": "6d2031811185a71752f3b30869d3bb22606f56962cb21b06b6648518a1f1c579",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "15",
           "date": "2026-12-24T01:13:18Z",
           "localizedDescription": "Fixes Map tab freeze and phone heating when switching to Map, eliminates duplicate launch requests, and switches Home's Collections mini-map tile to a static Apple Maps snapshot.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b14.ipa",
           "size": 5038567,
           "sha256": "459dd6ffbbb63862b374fb64cee2c2046addb7ad20a443fa6b9de9181e755472",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "13",
-          "date": "2026-12-23T20:37:03Z",
-          "localizedDescription": "Phase 5 Backlog Importers: Resumable Instagram & TikTok takeout .zip importer in Bulk Import (with folder/item swipe-to-delete, Board mapping, Focus Guides & 0-AI-cost commit) plus in-browser Apple Photos & local folder uploader on Web.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b13.ipa",
-          "size": 4807733,
-          "sha256": "80f540eefa0bf4bb77fd085cb19c3fe4e09af8f45615bbf2d2d17e382e323b73",
           "minOSVersion": "27.0"
         }
       ],
