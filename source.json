@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "15",
+          "date": "2026-12-24T01:13:18Z",
+          "localizedDescription": "Fixes Map tab freeze and phone heating when switching to Map, eliminates duplicate launch requests, and switches Home's Collections mini-map tile to a static Apple Maps snapshot.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b15.ipa",
+          "size": 5049108,
+          "sha256": "4b752c4d6042e9f0f8cdd4828d651bb73935dcc4ee4bdb9ca43f215487abf88e",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "14",
           "date": "2026-12-24T00:37:08Z",
           "localizedDescription": "New Home & Boards: Switch live between four full-featured Home layouts (Board Shelf, Collections, Gallery, and Studio) from the top-left Home menu or Account → Preferences—replacing the oversized blurred hero with native Large Title Home, 3-photo board collages, shoe-batch-proof recent grids, and Rediscover. Plus a scalable Boards browser inside Library (Saves | Boards) and reachable from Home with instant search, scope filters, sorting, and Collage / Compact / List modes.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b13.ipa",
           "size": 4807733,
           "sha256": "80f540eefa0bf4bb77fd085cb19c3fe4e09af8f45615bbf2d2d17e382e323b73",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "12",
-          "date": "2026-12-23T06:02:48Z",
-          "localizedDescription": "Restored pinch-to-zoom without accidental item opens, single-row Library filters with multi-select Types menu, floating Liquid Glass density slider, smoother transitions, and the Apple HIG (default) vs. Monochrome theme switcher alongside all Maps, Live Text, haptics & drag-to-select updates.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b12.ipa",
-          "size": 4628470,
-          "sha256": "1f0898c1163fee8df830c47e2f628123d8e0c42832bfb2470e8b88eb68a752da",
           "minOSVersion": "27.0"
         }
       ],
