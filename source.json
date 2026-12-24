@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "14",
+          "date": "2026-12-24T00:37:08Z",
+          "localizedDescription": "New Home & Boards: Switch live between four full-featured Home layouts (Board Shelf, Collections, Gallery, and Studio) from the top-left Home menu or Account → Preferences—replacing the oversized blurred hero with native Large Title Home, 3-photo board collages, shoe-batch-proof recent grids, and Rediscover. Plus a scalable Boards browser inside Library (Saves | Boards) and reachable from Home with instant search, scope filters, sorting, and Collage / Compact / List modes.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b14.ipa",
+          "size": 5038567,
+          "sha256": "459dd6ffbbb63862b374fb64cee2c2046addb7ad20a443fa6b9de9181e755472",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "13",
           "date": "2026-12-23T20:37:03Z",
           "localizedDescription": "Phase 5 Backlog Importers: Resumable Instagram & TikTok takeout .zip importer in Bulk Import (with folder/item swipe-to-delete, Board mapping, Focus Guides & 0-AI-cost commit) plus in-browser Apple Photos & local folder uploader on Web.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b12.ipa",
           "size": 4628470,
           "sha256": "1f0898c1163fee8df830c47e2f628123d8e0c42832bfb2470e8b88eb68a752da",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "11",
-          "date": "2026-12-22T06:55:00Z",
-          "localizedDescription": "Full-bleed Map canvas (no top frosted bar or Google badge), Search This Area only when needed, native grouped Filters form, and honest In This Area / All Saved Places list.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b11.ipa",
-          "size": 4540877,
-          "sha256": "ca280ec56417985b8d46265a5461f56e506454258951989e243f9e83e870bab0",
           "minOSVersion": "27.0"
         }
       ],
