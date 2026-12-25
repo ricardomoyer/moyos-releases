@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "18",
+          "date": "2026-12-25T16:27:46Z",
+          "localizedDescription": "Safer saves and uploads on weak connections, the library opens by itself after an offline start, photo location is removed before upload, very large photos are shrunk instead of rejected, Delete Account in the app, and layout fixes for small iPhones and large text.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b18.ipa",
+          "size": 5549055,
+          "sha256": "bf4d83ff31fa2007cf397b2de346693835928b668d63dfcbaafa1b041bdbd4ea",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "17",
           "date": "2026-12-24T21:18:20Z",
           "localizedDescription": "Dynamic video ingestion progress, fixed recipe title & summary hydration, default Food board, and cleaner Focus copy",
@@ -36,16 +46,6 @@
           "size": 5058236,
           "sha256": "6d2031811185a71752f3b30869d3bb22606f56962cb21b06b6648518a1f1c579",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "15",
-          "date": "2026-12-24T01:13:18Z",
-          "localizedDescription": "Fixes Map tab freeze and phone heating when switching to Map, eliminates duplicate launch requests, and switches Home's Collections mini-map tile to a static Apple Maps snapshot.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b15.ipa",
-          "size": 5049108,
-          "sha256": "4b752c4d6042e9f0f8cdd4828d651bb73935dcc4ee4bdb9ca43f215487abf88e",
-          "minOSVersion": "27.0"
         }
       ],
       "appPermissions": {
@@ -53,6 +53,8 @@
         "privacy": {
           "NSCameraUsageDescription": "Take photos or short clips to save directly into your moyOS library.",
           "NSLocationWhenInUseUsageDescription": "Show your current location alongside your saved places on the map.",
+          "NSMicrophoneUsageDescription": "Record sound with the video clips you take in moyOS.",
+          "NSPhotoLibraryAddUsageDescription": "Save photos and videos from moyOS to your photo library.",
           "NSPhotoLibraryUsageDescription": "Show your recent photos and videos right in Capture for one-tap saving."
         }
       }

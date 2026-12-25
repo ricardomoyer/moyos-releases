@@ -14,11 +14,11 @@ Binary-only AltStore Classic / SideStore source feed for **moyOS** (unsigned iOS
 
 ## Latest Release
 
-- **Version:** `0.2.0` (build `17`)
-- **Source Commit:** `moyos@b0331eb` (`b0331ebd5d90557d94f3793a62c20b7dcc2395dc`)
-- **Released:** 2026-12-24
-- **Size:** 5065026 bytes
-- **SHA-256:** `d0fe548c0b5d1f559209a7534a356f3a4c88d764487f97cac8f03959fc9cc9a5`
-- **Direct IPA:** [moyOS-0.2.0-b17.ipa](./builds/moyOS-0.2.0-b17.ipa)
+- **Version:** `0.2.0` (build `18`)
+- **Source Commit:** `moyos@5bef3d0` (`5bef3d099d0750b285ac337f8ef3b846ac4458ed`)
+- **Released:** 2026-12-25
+- **Size:** 5549055 bytes
+- **SHA-256:** `bf4d83ff31fa2007cf397b2de346693835928b668d63dfcbaafa1b041bdbd4ea`
+- **Direct IPA:** [moyOS-0.2.0-b18.ipa](./builds/moyOS-0.2.0-b18.ipa)
 
 > Free Apple Accounts require refreshing apps every 7 days via AltServer or SideStore.
