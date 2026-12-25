@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "19",
+          "date": "2026-12-25T17:58:46Z",
+          "localizedDescription": "Edit video key frames directly in Review Video from an instant scene-cut filmstrip, save video frames as a Photo Stack or Separate Photos (with Pose defaulting to Photo Stack), adaptive up-to-16 1080px key frames, and improved inspo search.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b19.ipa",
+          "size": 5620762,
+          "sha256": "323a03735281a67143fad8906a159ed1cb4562a8e81729c63c7c7bb5c35ba22a",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "18",
           "date": "2026-12-25T16:27:46Z",
           "localizedDescription": "Safer saves and uploads on weak connections, the library opens by itself after an offline start, photo location is removed before upload, very large photos are shrunk instead of rejected, Delete Account in the app, and layout fixes for small iPhones and large text.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b17.ipa",
           "size": 5065026,
           "sha256": "d0fe548c0b5d1f559209a7534a356f3a4c88d764487f97cac8f03959fc9cc9a5",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "16",
-          "date": "2026-12-24T19:40:39Z",
-          "localizedDescription": "Paste TikTok and Instagram Reels or Carousels directly into Capture to extract recipes, guides, places, key moments, and clean photo stacks without storing videos, plus friendlier platform-restriction messages.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b16.ipa",
-          "size": 5058236,
-          "sha256": "6d2031811185a71752f3b30869d3bb22606f56962cb21b06b6648518a1f1c579",
           "minOSVersion": "27.0"
         }
       ],
