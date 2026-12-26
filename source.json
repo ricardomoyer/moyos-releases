@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "20",
+          "date": "2026-12-26T17:05:19Z",
+          "localizedDescription": "Identify is easier to use: the photo now fills the screen while you frame a piece, matches open on their own page, and Save Product takes you straight to the saved item so you can fix anything right away. Shop titles are cleaned up automatically, and products saved from a board join that board.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b20.ipa",
+          "size": 5627894,
+          "sha256": "c0ebe903ddacc34a9799850e355e21057a6ae8ba0f6f88e0146288e7e210d2d0",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "19",
           "date": "2026-12-25T17:58:46Z",
           "localizedDescription": "Edit video key frames directly in Review Video from an instant scene-cut filmstrip, save video frames as a Photo Stack or Separate Photos (with Pose defaulting to Photo Stack), adaptive up-to-16 1080px key frames, and improved inspo search.",
@@ -35,16 +45,6 @@
           "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b18.ipa",
           "size": 5549055,
           "sha256": "bf4d83ff31fa2007cf397b2de346693835928b668d63dfcbaafa1b041bdbd4ea",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "17",
-          "date": "2026-12-24T21:18:20Z",
-          "localizedDescription": "Dynamic video ingestion progress, fixed recipe title & summary hydration, default Food board, and cleaner Focus copy",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b17.ipa",
-          "size": 5065026,
-          "sha256": "d0fe548c0b5d1f559209a7534a356f3a4c88d764487f97cac8f03959fc9cc9a5",
           "minOSVersion": "27.0"
         }
       ],
