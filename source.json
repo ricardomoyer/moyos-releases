@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "0.2.0",
+          "buildVersion": "21",
+          "date": "2026-12-26T23:10:29Z",
+          "localizedDescription": "Share to moyOS: tap Share on a product page in Safari, or in a shop app, and moyOS saves its photos, name, brand and price. You can share up to 12 photos too. Pasting a product link in Capture now does the same. If a shop refuses, you can open the page inside moyOS or just save the link.",
+          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b21.ipa",
+          "size": 5876711,
+          "sha256": "f4c14b4192b2e244303cfe66b6e2b72caf21fd65bca8be5e608dce67d8ec2356",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.2.0",
           "buildVersion": "20",
           "date": "2026-12-26T17:05:19Z",
           "localizedDescription": "Identify is easier to use: the photo now fills the screen while you frame a piece, matches open on their own page, and Save Product takes you straight to the saved item so you can fix anything right away. Shop titles are cleaned up automatically, and products saved from a board join that board.",
@@ -36,20 +46,12 @@
           "size": 5620762,
           "sha256": "323a03735281a67143fad8906a159ed1cb4562a8e81729c63c7c7bb5c35ba22a",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "18",
-          "date": "2026-12-25T16:27:46Z",
-          "localizedDescription": "Safer saves and uploads on weak connections, the library opens by itself after an offline start, photo location is removed before upload, very large photos are shrunk instead of rejected, Delete Account in the app, and layout fixes for small iPhones and large text.",
-          "downloadURL": "https://raw.githubusercontent.com/ricardomoyer/moyos-releases/main/builds/moyOS-0.2.0-b18.ipa",
-          "size": 5549055,
-          "sha256": "bf4d83ff31fa2007cf397b2de346693835928b668d63dfcbaafa1b041bdbd4ea",
-          "minOSVersion": "27.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
           "NSCameraUsageDescription": "Take photos or short clips to save directly into your moyOS library.",
           "NSLocationWhenInUseUsageDescription": "Show your current location alongside your saved places on the map.",
